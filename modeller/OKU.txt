@@ -1,0 +1,2 @@
+Buraya nizamiye.glb koyarsanız kodla kurulan kapının yerine o model kullanılır
+(yaklaşık 12 m genişliğe ölçeklenir ve zemine oturtulur).

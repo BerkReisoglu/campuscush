@@ -1,0 +1,46 @@
+MIT License
+
+Copyright (c) 2026 Muhammet Emre Özkan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+Scope of this licence
+
+The MIT licence above covers the code of this project (src/, scripts/ and the
+configuration files). It does not cover the following, which keep their own
+licences; see CREDITS.md for every source:
+
+- Assets: the character and car models in public/varliklar/ (Kenney, CC0 1.0)
+  and the Barlow Condensed typeface (SIL Open Font License 1.1).
+
+- Map data: the buildings, roads, gates and areas come from OpenStreetMap,
+  © OpenStreetMap contributors, and are available under the Open Database
+  License (ODbL) 1.0: https://www.openstreetmap.org/copyright
+  This applies to data/osm-raw.json and to the data derived from it
+  (src/veri/kampus.json, src/veri/arazi.json, the building outlines and names in
+  binalar.json). Anything that shows this data must credit
+  "© OpenStreetMap katkıda bulunanlar" (© OpenStreetMap contributors); the game
+  shows this credit in the corner of the screen and on its credits screen.
+
+- Elevation data: data/terrarium-*.png and the heights in src/veri/arazi.json
+  come from Mapzen Terrain Tiles; the required attribution is in CREDITS.md
+  and on the game's credits screen.
+
+- Images that students add in public/ogrenci/ belong to the students who made them.

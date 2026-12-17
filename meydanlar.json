@@ -1,0 +1,8 @@
+{
+  "_not": "Haritada (OSM) olmayan, fotoğraflardan eklenen kaplamalı meydanlar. Koordinatlar oyunun yerel metreleri (x = doğu, z = güney). kaplama: tugla | tas. Değiştirince: npm run arazi",
+  "meydanlar": [
+    { "ad": "SFL önü (üç havuzlu tuğla meydan)", "kaplama": "tugla", "poly": [[121, 153], [184, 151], [189, 190], [160, 197], [124, 194]] },
+    { "ad": "DMF - LMF avlusu (koridor kafesi)", "kaplama": "tugla", "poly": [[-33.5, 76.5], [-10.2, 82.8], [-10.5, 96], [-34, 96]] },
+    { "ad": "LMF - AMF avlusu", "kaplama": "tugla", "poly": [[56.6, 76], [84, 79.5], [84, 96], [57, 96]] }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "_not": "Bu dosyayı elle düzeltebilirsiniz. Kapı numaraları harita.png üzerindeki numaralardır. Değiştirince: npm run dunya",
+  "merkez": { "lat": 41.1690, "lon": 29.5632 },
+  "kutu": { "guney": 41.1660, "bati": 29.5588, "kuzey": 41.1724, "dogu": 29.5676 },
+  "nizamiyeKapi": 1,
+  "baslangicUzaklik": 26,
+  "baslangic": null,
+  "_baslangicNot": "baslangic null ise oyuncu nizamiyenin dışında, yolda başlar. Elle vermek için: { \"lat\": 41.1685, \"lon\": 29.5610, \"bakisDerece\": 110 }",
+  "hedefLMF": { "lat": 41.16830, "lon": 29.56352 },
+  "katYuksekligi": 3.3
+}
